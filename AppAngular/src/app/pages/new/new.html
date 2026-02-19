@@ -1,0 +1,7 @@
+<form [formGroup]="seriesForm" (ngSubmit)="enviar()">
+  <input type="text" formControlName="title" placeholder="Título (mín. 3 caracteres)">
+  <input type="text" formControlName="channel" placeholder="Canal">
+  <input type="number" formControlName="rating" placeholder="Rating (0-10)">
+  
+  <button type="submit" [disabled]="seriesForm.invalid">Crear Serie</button>
+</form>
